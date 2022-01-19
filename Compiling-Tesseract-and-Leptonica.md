@@ -17,19 +17,31 @@ linking leptonica into tesseract which increases file size (since the leptonica 
 	
 4. Build Leptonica:
 
-	```
+```
 	vcpkg install giflib:x86-windows-static libjpeg-turbo:x86-windows-static liblzma:x86-windows-static libpng:x86-windows-static tiff:x86-windows-static zlib:x86-windows-static
-	vcpkg install giflib:x64-windows-static libjpeg-turbo:x64-windows-static liblzma:x64-windows-static libpng:x64-windows-static tiff:x64-windows-static zlib:x64-windows-static
+	vcpkg install giflib:x64-windows-static libjpeg-turbo:x64-windows-static liblzma:x64-windows-static libpng:x64-windows-static tiff:x64-windows-
+static zlib:x64-windows-static
+```
+```
 	git clone https://github.com/DanBloomberg/leptonica.git & cd leptonica	
 	git checkout -b 1.80.0 1.80.0
+```
+```
 	mkdir vs17-x86 & cd vs17-x86
+```
+```
 	cmake .. -G "Visual Studio 17 2022" -A Win32 -DSW_BUILD=OFF -DBUILD_SHARED_LIBS=ON -DCMAKE_TOOLCHAIN_FILE=%VCPKG_HOME%\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x86-windows-static -DCMAKE_INSTALL_PREFIX=..\..\build\x86
 	cmake --build . --config Release --target install
+```
+```
 	cd ..
 	mkdir vs17-x64 & cd vs17-x64
+```
+```
 	cmake .. -G "Visual Studio 17 2022" -A x64 -DSW_BUILD=OFF -DBUILD_SHARED_LIBS=ON  -DCMAKE_TOOLCHAIN_FILE=%VCPKG_HOME%\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static -DCMAKE_INSTALL_PREFIX=..\..\build\x64
 	cmake --build . --config Release --target install
-	```
+```
+
 4. Build Tesseract:
 	
 	
