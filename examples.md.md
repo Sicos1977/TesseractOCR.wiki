@@ -23,7 +23,7 @@ using (var engine = new TesseractEngine(@"./tessdata", "eng", EngineMode.Default
 
 ## Basic Text from Image bytes
 ```cs
-FileStream fs = new FileStream(filename, FileMode.Open, file_access);
+var fs = new FileStream(filename, FileMode.Open, file_access);
 var ms = new MemoryStream();
 fs.CopyTo(ms);
 fs.Close();
