@@ -1,10 +1,8 @@
 # Examples
-* [Index](./ReadMe.md)
-* Most of these are taken from the [tesseract-samples](https://github.com/charlesw/tesseract-samples) project
 
 ## Notes
-* you need trained data in `tessdata` by language
-  * You can get them at https://github.com/tesseract-ocr/tessdata or https://github.com/tesseract-ocr/tessdata_fast
+* You need trained data in `tessdata` by language
+* You can get them at https://github.com/tesseract-ocr/tessdata or https://github.com/tesseract-ocr/tessdata_fast
 
 ## Basic Text from Image from filepath
 * from [Tesseract.ConsoleDemo/Program.cs](https://github.com/charlesw/tesseract-samples/blob/master/src/Tesseract.ConsoleDemo/Program.cs)
