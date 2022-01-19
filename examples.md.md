@@ -27,9 +27,7 @@ using (var fs = new FileStream(filename, FileMode.Open, file_access)) ;
 using (var ms = new MemoryStream())
 {
     fs.CopyTo(ms);
-    fs.Close();
     bytes[] fileBytes = ms.ToArray();
-    ms.Close();
     using (var engine = new TesseractEngine(@"./tessdata", "eng", EngineMode.Default))
     {
         using (var img = Pix.LoadFromMemory(fileBytes))
