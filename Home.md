@@ -1,1 +1,6 @@
-Welcome to the TesseractOCR wiki!
+# Docs
+* [Home](../Home.md)
+
+## Table of contents
+* [Compling tesseract and leptonica.md](./Compling_tesseract_and_leptonica.md)
+* [Examples](./examples.md)
