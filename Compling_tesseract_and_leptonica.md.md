@@ -6,7 +6,7 @@ Build instructions for Tesseract 5.1.0 and leptonica 1.82.0. Please note that bu
 has been tested with the listed versions building against any other versions including master may not work as expected and
 aren't supported.
 
-The following also differ from [[Compiling-Tesseract-and-Leptonica]] in that they use vcpkg to manage the dependencies. 
+The following also differ from Compiling-Tesseract-and-Leptonica in that they use vcpkg to manage the dependencies. 
 The main benefit of this is that it's possible to compile tesseract against the leptonica dll rather than statically 
 linking leptonica into tesseract which increases file size (since the leptonica dll is still required). 
 
