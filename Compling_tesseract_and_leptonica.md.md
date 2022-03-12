@@ -42,8 +42,8 @@ cmake --build . --config Release --target install
 	
 ```	
 git clone https://github.com/tesseract-ocr/tesseract.git
-cd tesserct
-git checkout -b 5.0.0 5.0.0
+cd tesseract
+git checkout -b 5.1.0 5.1.0
 
 mkdir vs17-x86 & cd vs17-x86
 
