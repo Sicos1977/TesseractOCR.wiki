@@ -62,37 +62,3 @@ using (var renderer = TesseractOCR.Renderers.Result.CreatePdfRenderer(@"test.pdf
     }
 }
 ```
-
-## Image to pdf returning file bytes
-```cs
-var tmpPdfLocation = "./tessdata/pdf";
-var sep = Path.PathSeparator;
-var tmpFile = tmpPdfLocation + sep + Path.GetTempFileName();
-var fileBytes = null;
-
-using (IResultRenderer renderer = Tesseract.PdfResultRenderer.CreatePdfRenderer(tmpFile, @"./tessdata", false))
-using (renderer.BeginDocument("Serachablepdftest"))
-{
-    // string configurationFilePath = @"C:\tessdata";
-    using (TesseractEngine engine2 = new TesseractEngine(configurationFilePath, "eng", EngineMode.TesseractAndLstm))
-    {
-        using (var img = Pix.LoadFromFile(@"C:\file-page1.jpg"))
-        {
-            using (var page = engine.Process(img, "Searchablepdftest"))
-            {
-                renderer.AddPage(page);
-            }
-        }
-    }
-
-}
-// on dispose file should be created
-using(var stream = new FileStream(tmpFile, FileMode.Open, FileAccess.Read))
-using(var ms = new MemoryStream())
-{
-    stream.CopyTo(ms);
-    fileBytes = ms.ToArray();
-}
-// delete tmp file
-File.Delete(tmpFile);
-```
