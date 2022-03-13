@@ -28,13 +28,13 @@ using (var ms = new MemoryStream())
 {
     fs.CopyTo(ms);
     bytes[] fileBytes = ms.ToArray();
-    using (var engine = new TesseractEngine(@"./tessdata", "eng", EngineMode.Default))
+    using (var engine = new Engine(@"./tessdata", Language.English, EngineMode.Default))
     {
-        using (var img = Pix.LoadFromMemory(fileBytes))
+        using (var img = TesseractOCR.Pix.Image.LoadFromMemory(fileBytes))
         {
             using (var page = engine.Process(img))
             {
-                var txt = page.GetText();
+                var txt = page.Text;
             }
         }
     }
@@ -43,17 +43,17 @@ using (var ms = new MemoryStream())
 
 ## Image to txt searchable pdf using paths
 ```cs
-using (IResultRenderer renderer = Tesseract.PdfResultRenderer.CreatePdfRenderer(@"test.pdf", @"./tessdata", false))
+using (var renderer = TesseractOCR.Renderers.Result.CreatePdfRenderer(@"test.pdf", @"./tessdata", false))
 {
     // PDF Title
-    using (renderer.BeginDocument("Serachablepdftest"))
+    using (renderer.BeginDocument("SearchablePdfTest"))
     {
-        string configurationFilePath = @"C:\tessdata";
-        using (TesseractEngine engine = new TesseractEngine(configurationFilePath, "eng", EngineMode.TesseractAndLstm))
+        const string configurationFilePath = @"C:\tessdata";
+        using (var engine = new Engine(configurationFilePath, Language.English, EngineMode.TesseractAndLstm))
         {
-            using (var img = Pix.LoadFromFile(@"C:\file-page1.jpg"))
+            using (var img = TesseractOCR.Pix.Image.LoadFromFile(@"C:\file-page1.jpg"))
             {
-                using (var page = engine.Process(img, "Serachablepdftest"))
+                using (var page = engine.Process(img, "SearchablePdfTest"))
                 {
                     renderer.AddPage(page);
                 }
