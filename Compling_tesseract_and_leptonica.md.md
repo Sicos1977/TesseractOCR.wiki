@@ -22,7 +22,7 @@ vcpkg install giflib:x86-windows-static libjpeg-turbo:x86-windows-static liblzma
 vcpkg install giflib:x64-windows-static libjpeg-turbo:x64-windows-static liblzma:x64-windows-static libpng:x64-windows-static tiff:x64-windows-static zlib:x64-windows-static
 
 git clone https://github.com/DanBloomberg/leptonica.git & cd leptonica	
-git checkout -b 1.82.0 1.82.0
+git checkout -b 1.83.0 1.83.0
 
 mkdir vs22-x86 & cd vs22-x86
 
@@ -46,7 +46,7 @@ cd ..
 ```	
 git clone https://github.com/tesseract-ocr/tesseract.git
 cd tesseract
-git checkout -b 5.2.0 5.2.0
+git checkout -b 5.3.0 5.3.0
 
 mkdir vs22-x86 & cd vs22-x86
 
