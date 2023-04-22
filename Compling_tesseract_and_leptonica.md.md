@@ -2,7 +2,7 @@
 * [Index](./ReadMe.md)
 
 ## Notes
-Build instructions for Tesseract 5.2.0 and leptonica 1.82.0. Please note that build systems do change so while the following
+Build instructions for Tesseract 5.3.1 and leptonica 1.83.0. Please note that build systems do change so while the following
 has been tested with the listed versions building against any other versions including master may not work as expected and
 aren't supported.
 
