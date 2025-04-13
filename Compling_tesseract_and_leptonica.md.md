@@ -2,7 +2,7 @@
 * [Index](./ReadMe.md)
 
 ## Notes
-Build instructions for Tesseract 5.3.1 and leptonica 1.83.0. Please note that build systems do change so while the following
+Build instructions for Tesseract 5.5.0 and leptonica 1.85.0. Please note that build systems do change so while the following
 has been tested with the listed versions building against any other versions including master may not work as expected and
 aren't supported.
 
@@ -46,7 +46,7 @@ cd ..
 ```	
 git clone https://github.com/tesseract-ocr/tesseract.git
 cd tesseract
-git checkout -b 5.4.1 5.4.1
+git checkout -b 5.5.0 5.5.0
 
 mkdir vs22-x86 & cd vs22-x86
 
