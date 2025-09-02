@@ -1,4 +1,4 @@
-A big thank you yo @fwaris for this guid.
+A big thank you to @fwaris for this guide.
 
 _It took me a while to get TesseractOCR running under Linux._
 _For anyone looking to do the same, below is the Dockerfile I ended up with._
