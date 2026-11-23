@@ -64,7 +64,7 @@ cd ..
 mkdir vs26-x64 
 cd vs26-x64
 
-cmake .. -G "Visual Studio 18 2026" -A x64 -DAUTO_OPTIMIZE=OFF -DSW_BUILD=OFF -DBUILD_TRAINING_TOOLS=OFF -DBUILD_SHARED_LIBS=ON -DCMAKE_INSTALL_PREFIX=..\..\build\x64
+cmake .. -G "Visual Studio 18 2026" -A x64 -DAUTO_OPTIMIZE=OFF -DSW_BUILD=OFF -DBUILD_TRAINING_TOOLS=OFF -DBUILD_SHARED_LIBS=ON "-DCMAKE_INSTALL_PREFIX=..\..\build\x64"
 cmake --build . --config Release --target install
 ```
 	
