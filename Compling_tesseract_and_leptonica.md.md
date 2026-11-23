@@ -67,11 +67,6 @@ cd vs26-x64
 cmake .. -G "Visual Studio 18 2026" -A x64 -DAUTO_OPTIMIZE=OFF -DSW_BUILD=OFF -DBUILD_TRAINING_TOOLS=OFF -DBUILD_SHARED_LIBS=ON -DCMAKE_INSTALL_PREFIX=..\..\build\x64
 cmake --build . --config Release --target install
 ```
-
-### Leptonica Notes:
-
-* Leptonica now needs to be built to use shared libraries (dlls) explicitly, this is accomplished by setting the ``BUILD_SHARED_LIBS`` to ``ON`` (``-DBUILD_SHARED_LIBS=ON``)
-* Using [Self build](https://github.com/SoftwareNetwork/sw)  hasn't been tested and is disabled using ``SW_BUILD=OFF``.
 	
 ### Tesseract Notes:
 
