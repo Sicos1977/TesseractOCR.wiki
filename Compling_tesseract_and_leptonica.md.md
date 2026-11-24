@@ -35,8 +35,8 @@ cmake --build . --config Release --target install
 
 cd ..
 
-mkdir vs22-x64
-cd vs22-x64
+mkdir vs26-x64
+cd vs26-x64
 
 cmake .. -G "Visual Studio 18 2026" -A x64 -DSW_BUILD=OFF -DBUILD_SHARED_LIBS=ON  -DCMAKE_TOOLCHAIN_FILE=%VCPKG_HOME%\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static "-DCMAKE_INSTALL_PREFIX=..\..\build\x64"
 cmake --build . --config Release --target install
