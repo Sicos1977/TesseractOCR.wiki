@@ -70,7 +70,5 @@ cmake --build . --config Release --target install
 	
 ### Tesseract Notes:
 
-* For portability architecture optimizations have been disabled using ``-DAUTO_OPTIMIZE=OFF`. 
-  This however will disable platform specific optimizations (AVX, SSE4.1, etc) which would likely
-  result in better performance if your guarantied they will be available.
+* For portability, architecture optimizations have been disabled using -DAUTO_OPTIMIZE=OFF. This, however, will disable platform-specific optimizations (AVX, SSE4.1, etc.), which would likely result in better performance if you're guaranteed they will be available.
 * Like leptonica Self Build has also been disabled using ``-DSW_BUILD=OFF``.
