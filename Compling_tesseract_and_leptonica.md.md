@@ -20,7 +20,8 @@ linking leptonica into tesseract which increases file size (since the leptonica 
 The following commands are done from a Powershell window
 
 ```
-vcpkg install giflib:x86-windows-static libjpeg-turbo:x86-windows-static liblzma:x86-windows-static libpng:x86-windows-static tiff:x86-windows-static libwebp:x86-windows-static openjpeg:86-windows-static zlib:x86-windows-static
+vcpkg install giflib:x86-windows-static libjpeg-turbo:x86-windows-static liblzma:x86-windows-static libpng:x86-windows-static tiff:x86-windows-static libwebp:x86-windows-static openjpeg:x86-windows-static zlib:x86-windows-static
+
 vcpkg install giflib:x64-windows-static libjpeg-turbo:x64-windows-static liblzma:x64-windows-static libpng:x64-windows-static tiff:x64-windows-static libwebp:x64-windows-static openjpeg:x64-windows-static zlib:x64-windows-static
 
 git clone https://github.com/DanBloomberg/leptonica.git 
