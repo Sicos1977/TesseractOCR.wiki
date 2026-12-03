@@ -52,7 +52,7 @@ cd ..
 ```	
 git clone https://github.com/tesseract-ocr/tesseract.git
 cd tesseract
-git checkout -b 5.5.4 5.5.4
+git checkout -b 5.5.5 5.5.5
 
 mkdir vs26-x86 
 cd vs26-x86
