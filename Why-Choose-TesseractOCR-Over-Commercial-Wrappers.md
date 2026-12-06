@@ -42,7 +42,7 @@ Commercial vendors often rely on outdated talking points and fear, uncertainty, 
 
 | Feature | TesseractOCR (Open Source) | Commercial Tesseract Wrappers |
 | :--- | :--- | :--- |
-| **Underlying OCR Engine** | Google Tesseract 5.5.4 + Leptonica 1.87.0 | Google Tesseract (often older builds) |
+| **Underlying OCR Engine** | Google Tesseract 5.5.5 + Leptonica 1.87.0 | Google Tesseract (often older builds) |
 | **OCR Accuracy** | Identical (same LSTM models & engine) | Identical (same LSTM models & engine) |
 | **License Cost** | **Free (Apache 2.0)** | Hundreds to thousands of dollars/year |
 | **Long-Term Risk / Lock-in** | **Zero lock-in** (community-backed, forkable) | High vendor lock-in & recurring license fees |
